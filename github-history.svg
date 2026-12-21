@@ -30,7 +30,7 @@
   <text x="516" y="168" text-anchor="end" class="count">656</text>
   <text x="24" y="195" class="year">2019</text>
   <rect x="70" y="182" width="1" height="17" rx="3" fill="#58a6ff"/>
-  <rect x="71" y="182" width="24" height="17" rx="3" fill="#bc8cff"/>
+  <rect x="71" y="182" width="23" height="17" rx="3" fill="#bc8cff"/>
   <text x="516" y="195" text-anchor="end" class="count">340</text>
   <text x="24" y="222" class="year">2020</text>
   <rect x="70" y="209" width="20" height="17" rx="3" fill="#58a6ff"/>
@@ -42,7 +42,7 @@
   <text x="516" y="249" text-anchor="end" class="count">320</text>
   <text x="24" y="276" class="year">2022</text>
   <rect x="70" y="263" width="1" height="17" rx="3" fill="#58a6ff"/>
-  <rect x="71" y="263" width="84" height="17" rx="3" fill="#bc8cff"/>
+  <rect x="71" y="263" width="83" height="17" rx="3" fill="#bc8cff"/>
   <text x="516" y="276" text-anchor="end" class="count">1,191</text>
   <text x="24" y="303" class="year">2023</text>
   <rect x="70" y="290" width="9" height="17" rx="3" fill="#58a6ff"/>
@@ -59,5 +59,5 @@
   <text x="24" y="384" class="year">2026</text>
   <rect x="70" y="371" width="390" height="17" rx="3" fill="#58a6ff"/>
   <rect x="460" y="371" width="0" height="17" rx="3" fill="#bc8cff"/>
-  <text x="516" y="384" text-anchor="end" class="count">5,472</text>
+  <text x="516" y="384" text-anchor="end" class="count">5,484</text>
 </svg>
