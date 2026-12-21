@@ -25,8 +25,8 @@
   <rect x="85" y="128" width="39" height="17" rx="3" fill="#bc8cff"/>
   <text x="516" y="141" text-anchor="end" class="count">760</text>
   <text x="24" y="168" class="year">2018</text>
-  <rect x="70" y="155" width="24" height="17" rx="3" fill="#58a6ff"/>
-  <rect x="94" y="155" width="23" height="17" rx="3" fill="#bc8cff"/>
+  <rect x="70" y="155" width="23" height="17" rx="3" fill="#58a6ff"/>
+  <rect x="93" y="155" width="23" height="17" rx="3" fill="#bc8cff"/>
   <text x="516" y="168" text-anchor="end" class="count">656</text>
   <text x="24" y="195" class="year">2019</text>
   <rect x="70" y="182" width="1" height="17" rx="3" fill="#58a6ff"/>
@@ -53,11 +53,11 @@
   <rect x="102" y="317" width="0" height="17" rx="3" fill="#bc8cff"/>
   <text x="516" y="330" text-anchor="end" class="count">454</text>
   <text x="24" y="357" class="year">2025</text>
-  <rect x="70" y="344" width="192" height="17" rx="3" fill="#58a6ff"/>
-  <rect x="262" y="344" width="0" height="17" rx="3" fill="#bc8cff"/>
+  <rect x="70" y="344" width="191" height="17" rx="3" fill="#58a6ff"/>
+  <rect x="261" y="344" width="0" height="17" rx="3" fill="#bc8cff"/>
   <text x="516" y="357" text-anchor="end" class="count">2,697</text>
   <text x="24" y="384" class="year">2026</text>
   <rect x="70" y="371" width="390" height="17" rx="3" fill="#58a6ff"/>
   <rect x="460" y="371" width="0" height="17" rx="3" fill="#bc8cff"/>
-  <text x="516" y="384" text-anchor="end" class="count">5,484</text>
+  <text x="516" y="384" text-anchor="end" class="count">5,501</text>
 </svg>
