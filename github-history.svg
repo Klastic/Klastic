@@ -63,5 +63,5 @@
   <text x="24" y="411" class="year">2027</text>
   <rect x="70" y="398" width="1" height="17" rx="3" fill="#58a6ff"/>
   <rect x="71" y="398" width="0" height="17" rx="3" fill="#bc8cff"/>
-  <text x="516" y="411" text-anchor="end" class="count">11</text>
+  <text x="516" y="411" text-anchor="end" class="count">19</text>
 </svg>
